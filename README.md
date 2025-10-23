@@ -1,1 +1,3 @@
 # Retail Staffing Services
+
+Manages workforce recruitment and placement operations for retail staffing agencies. Recruiters register candidates with profile URIs and skill descriptions, update screening statuses as evaluation progresses, and create placement records when candidates are matched with employers. The platform tracks performance ratings and placement activity status throughout employment periods. When placements end, candidate status automatically updates to "available" for re-placement. Authorization checks ensure only the original recruiter can manage their candidates and associated placements, maintaining clear accountability chains in the staffing workflow.
